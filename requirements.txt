@@ -1,0 +1,21 @@
+# Core MCP
+mcp>=1.2.0
+
+# Face recognition
+insightface>=0.7.3
+onnxruntime-gpu>=1.18.0 ; sys_platform == "win32"
+# If you do not have an NVIDIA GPU, comment the line above and uncomment below:
+# onnxruntime>=1.18.0
+
+# Vector search
+faiss-cpu>=1.8.0
+# If you have CUDA + want GPU FAISS on Linux, install faiss-gpu instead (not available on Windows via pip).
+
+# Image handling
+opencv-python>=4.10.0.84
+Pillow>=10.4.0
+pillow-heif>=0.18.0   # HEIC/HEIF support
+numpy>=1.26.0
+
+# Utilities
+tqdm>=4.66.0
