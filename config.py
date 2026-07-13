@@ -18,7 +18,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 # Folder that will be recursively scanned for photos.
 # Change this to an absolute path if "Events" does not live next to this file,
 # e.g. r"C:\Users\you\Pictures\Events"
-EVENTS_FOLDER = Path(r"C:\Users\Ficti\Downloads\Events\Events")
+EVENTS_FOLDER = 
 
 # Database folder (FAISS index + metadata)
 DATABASE_DIR = PROJECT_ROOT / "database"
